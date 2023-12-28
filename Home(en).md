@@ -11,7 +11,7 @@ At this moment, there is no stable version.
 You can download the latest versions from the [Git repository](https://github.com/luatexja/luatexja).
 
 LuaTeX-ja is also available from the following archive and distributions:
-   * [CTAN](https://www.ctan.org/tex-archive/macros/luatex/generic/luatexja)
+   * [CTAN](https://www.ctan.org/pkg/luatexja)
    * [MiKTeX](https://miktex.org/packages/luatexja)
    * [TeX Live](https://www.tug.org/svn/texlive/trunk/Master/texmf-dist/tex/luatex/luatexja/)
 
