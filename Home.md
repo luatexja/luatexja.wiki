@@ -3,7 +3,7 @@ Language: [en](Home(en)) | ja | [zh](Home(zh))
 # LuaTeX-ja プロジェクト wiki
 
 Lua(La)TeX を用いて pTeX 同様の日本語処理を行うマクロの作成を目的としたプロジェクトです．ライセンスは modified BSD です．
- * 発端は [TeX forum: 「LuaTeX で日本語」](http://oku.edu.mie-u.ac.jp/tex/mod/forum/discuss.php?d=627) です．
+ * 発端は [TeX forum: 「LuaTeX で日本語」](https://okumuralab.org/tex/mod/forum/discuss.php?d=627) です．
  * 元々は https://osdn.net/projects/luatex-ja でホストしていましたが，OSDN へのアクセスが不安定なので，GitHub に移行作業をしています．**まだこの Wiki は構築中です**
  
 ## ダウンロード
