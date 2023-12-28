@@ -11,7 +11,7 @@ Lua(La)TeX を用いて pTeX 同様の日本語処理を行うマクロの作成
 現在のところ，開発版のみが存在します．そのため，仕様はまだ固まっていないことにご留意下さい．
  * [master ブランチのスナップショット (zip)](https://github.com/luatexja/luatexja/archive/refs/heads/master.zip)．開発は通常別ブランチを切って行っておりますので，「最新版」ではないことに注意して下さい．開発が一段落するごとに更新されます．
  * 以下のアーカイブ，およびディストリビューションにも収録されています．これらは上の master ブランチのスナップショットと合わせて更新されていく予定です．
-   * [CTAN](https://www.ctan.org/tex-archive/macros/luatex/generic/luatexja)
+   * [CTAN](https://www.ctan.org/pkg/luatexja)
    * [MiKTeX](https://miktex.org/packages/luatexja)
    * [TeX Live](https://www.tug.org/svn/texlive/trunk/Master/texmf-dist/tex/luatex/luatexja/)
 
